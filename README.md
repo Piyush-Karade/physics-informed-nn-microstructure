@@ -18,7 +18,7 @@ M.Tech thesis, NIT Calicut (2026). Supervisor: Dr. K. Arun Babu.
 ## Results
 
 All models trained on an identical 80/10/10 split; metrics on the held-out 10%
-test partition (121 samples).
+test partition.
 
 | Model | R² (DRX fraction) | MSE (DRX fraction) | R² (grain size) | MSE (grain size) |
 |---|---|---|---|---|
